@@ -26,7 +26,7 @@ import {
 } from "@/components/ui/alert"
 
 const JIKAN_SEARCH_URL = "https://api.jikan.moe/v4/anime"
-const BACKEND_SYNC_URL = "http://localhost:5000/api/anime/sync"
+const BACKEND_SYNC_URL = "https://animeproject2-a92r.onrender.com"
 
 export default function AddAnime() {
   const [query, setQuery] = useState("")
